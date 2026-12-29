@@ -2,7 +2,7 @@
 
 **USAF Veteran | C# / .NET**
 
-DC metro area · Active SECRET clearance · Bilingual (English / Spanish)
+DC metro area · Current Secret clearance · Bilingual (English / Spanish)
 
 ---
 
