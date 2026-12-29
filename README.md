@@ -1,20 +1,12 @@
 # Ronnie Feliz
 
-**USAF Veteran | Microsoft Software & Systems Academy | C# / .NET**
+**USAF Veteran | C# / .NET**
 
 DC metro area · Active SECRET clearance · Bilingual (English / Spanish)
 
 ---
 
-I spent five years in the U.S. Air Force and separated in October 2026 as a Senior Airman (E-4), AFSC 2W1X1, Honorable discharge. I'm now in the Microsoft Software & Systems Academy building toward a .NET development role.
-
----
-
-## Right Now
-
-**Microsoft Software & Systems Academy** — Nov 2026 – Mar 2027
-
-Full-time program in C# and .NET, with cloud coursework on Azure and a capstone later in the program. Graduating **12 March 2027** and targeting .NET developer roles after.
+I spent five years in the U.S. Air Force and separated in October 2026 as a Senior Airman (E-4), AFSC 2W1X1, Honorable discharge. I'm now building toward a .NET development role.
 
 ---
 
@@ -24,11 +16,10 @@ Full-time program in C# and .NET, with cloud coursework on Azure and a capstone 
 
 AFSC 2W1X1, Aircraft Armament Systems.
 
-**IT support (additional duty)** — ~1.5 years, 15–25 hrs/week
+**IT support** — ~1.5 years
 
 - Active Directory account lifecycle — creation, modification, disablement
 - Workstation imaging and reimaging
-- End-user ticket triage and escalation
 
 ---
 
